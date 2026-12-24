@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="PoultryMonitoringSystem.API/PoultryMonitoringSystem.API.csproj" />
+  <Project Path="PoultryMonitoringSystem.Core/PoultryMonitoringSystem.Core.csproj" />
+  <Project Path="PoultryMonitoringSystem.Infrastructure/PoultryMonitoringSystem.Infrastructure.csproj" />
+</Solution>

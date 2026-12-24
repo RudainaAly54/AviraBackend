@@ -1,0 +1,115 @@
+﻿{
+   "CodeGenerationMode": 4,
+   "ContextClassName": "PoultryMonitoringDBContext",
+   "ContextNamespace": null,
+   "FilterSchemas": false,
+   "IncludeConnectionString": false,
+   "IrregularWords": null,
+   "MinimumProductVersion": "2.6.1465",
+   "ModelNamespace": null,
+   "OutputContextPath": null,
+   "OutputPath": "Models",
+   "PluralRules": null,
+   "PreserveCasingWithRegex": true,
+   "ProjectRootNamespace": "PoultryMonitoringSystem.Infrastructure",
+   "Schemas": null,
+   "SelectedHandlebarsLanguage": 2,
+   "SelectedToBeGenerated": 0,
+   "SingularRules": null,
+   "T4TemplatePath": null,
+   "Tables": [
+      {
+         "Name": "[dbo].[AIModels]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[AlertAcknowledgements]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Alerts]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[AlertThresholdConfigurations]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Cameras]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[ChickenObservations]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Chickens]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Devices]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[DeviceStatus]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Farms]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[FarmUsers]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[FlockAggregates]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Houses]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[RiskAssessments]",
+         "ObjectType": 0
+      },
+      
+      {
+         "Name": "[dbo].[SensorData]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[ThermalAnalysisResults]",
+         "ObjectType": 0
+      }
+   ],
+   "UiHint": null,
+   "UncountableWords": null,
+   "UseAsyncStoredProcedureCalls": true,
+   "UseBoolPropertiesWithoutDefaultSql": false,
+   "UseDatabaseNames": false,
+   "UseDatabaseNamesForRoutines": true,
+   "UseDateOnlyTimeOnly": true,
+   "UseDbContextSplitting": false,
+   "UseDecimalDataAnnotationForSprocResult": true,
+   "UseFluentApiOnly": true,
+   "UseHandleBars": false,
+   "UseHierarchyId": false,
+   "UseInflector": true,
+   "UseInternalAccessModifiersForSprocsAndFunctions": false,
+   "UseLegacyPluralizer": false,
+   "UseManyToManyEntity": false,
+   "UseNoDefaultConstructor": false,
+   "UseNoNavigations": false,
+   "UseNoObjectFilter": false,
+   "UseNodaTime": false,
+   "UseNullableReferences": false,
+   "UsePrefixNavigationNaming": false,
+   "UseSchemaFolders": false,
+   "UseSchemaNamespaces": false,
+   "UseSpatial": false,
+   "UseT4": false,
+   "UseT4Split": false,
+   "UseTypedTvpParameters": true
+}
